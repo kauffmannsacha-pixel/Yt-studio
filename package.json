@@ -13,8 +13,8 @@
     "preview": "electron-vite preview",
     "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
     "test": "vitest run",
-    "dist:win": "electron-vite build && electron-builder --win nsis --x64",
-    "dist:dir": "electron-vite build && electron-builder --dir"
+    "dist:win": "electron-vite build && electron-builder --win nsis --x64 --publish never",
+    "dist:dir": "electron-vite build && electron-builder --dir --publish never"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.15.0",
