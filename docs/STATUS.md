@@ -34,5 +34,5 @@ Légende : ✅ fonctionnel · 🟡 partiel · ⏳ pas encore développé
 - `npm test` : 20 tests OK (migrations, clés étrangères, transactions, persistance, paramètres, dashboard vide et agrégé, secrets, sauvegardes, recherche, masquage des logs)
 - Application lancée (Linux, Xvfb) et parcourue automatiquement : dashboard, personnalisation, période, recherche, paramètres, sauvegarde, thème clair — aucune erreur console
 - Build empaqueté (asar) lancé : base SQLite créée et migrée
-- `electron-builder --win` : l'application Windows (`win-unpacked/ClipStudio OS.exe`) se construit ; l'étape NSIS n'a pas pu être finalisée dans l'environnement Linux de développement (Wine indisponible). L'installateur `.exe` est construit par le workflow GitHub Actions sur Windows.
+- Workflow GitHub Actions « Build Windows » (windows-latest) : typecheck + tests + installateur `ClipStudio-OS-Setup-0.1.0.exe` construits avec succès (artefact téléchargeable du workflow). L'installateur n'est pas signé (avertissement SmartScreen attendu).
 - **Non testé sur une vraie machine Windows** à ce stade.
